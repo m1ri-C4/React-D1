@@ -1,7 +1,12 @@
+import Button from "./Button";
+
 function Image(props) {
     return (
-        <img className="custom-image"
-            src={props.src} alt={props.alt} />
+        <div className="image-container">
+            <img className="custom-image"
+                src={props.src} alt={props.alt} />
+            <Button text={props.buttonText} />
+        </div>
     );
 }
 
